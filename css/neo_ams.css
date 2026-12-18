@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#172b42;font:16px/1.55 Roboto,Arial,sans-serif}
+header{background:#1a365d;color:white;padding:24px max(20px,calc((100% - 900px)/2));}
+header div{font-size:30px;font-weight:700}
+small{font-size:14px;font-weight:400}
+header p{margin:4px 0}
+main{max-width:940px;margin:auto;padding:20px}
+aside{border-left:4px solid #9b6326;background:#fff7e8;padding:14px;margin-bottom:24px}
+label{display:block;font-weight:700}
+input{width:100%;padding:14px;font:inherit;border:1px solid #8798aa;border-radius:8px;margin:8px 0 16px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;background:white;color:#1a365d;border:1px solid #a9b7c5;padding:9px 14px;border-radius:8px;cursor:pointer}
+button[aria-pressed=true]{background:#1a365d;color:white}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #527ba5;outline-offset:3px}
+details{background:white;border:1px solid #d8e0e8;border-radius:8px;margin:10px 0;padding:16px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:12px 0}
+ .meta,footer,#count{color:#526477;font-size:14px}
+footer{margin-top:24px}
+
+.back{display:inline-block;color:white;padding:8px 0;margin-bottom:8px}
+.back:focus-visible{outline:2px solid white;outline-offset:3px}
+summary,details,button{overflow-wrap:anywhere;max-width:100%}
+@media(max-width:480px){main{padding:14px}button{padding:9px 11px}details{padding:13px}}
